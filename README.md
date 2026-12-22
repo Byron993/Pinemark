@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.2-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.3-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemark-51o.pages.dev/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemark-51o.pages.dev/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemark-51o.pages.dev/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.2-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.2-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.3-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.3-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -32,7 +32,7 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
 **Pinemark** is a featherweight Universal native macOS menu bar taskbook crafted for calm, focused daily work and life across Apple Silicon (`M1–M6`) and Intel Macs:
 
 - 🎨 **6 Pure Paper Palettes + System / Light / Dark Mode**: Switch effortlessly among **Pine, Sakura, Oat Latte, Sea Salt, Lavender, and Peach** in both light and dark appearances—rendered with macOS built-in `SF Pro`, `PingFang SC`, and tabular `SF Pro Rounded` typography in crisp independent rounded cards.
-- ⚡ **Paste Long Notices → Get Clean Capsule Tasks in 1 Second**: Drop verbose group messages or emails into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with your own `DeepSeek`, `OpenAI`, or `Claude` API key (stored securely in macOS Keychain) or **100% free & offline via local `Ollama`**.
+- ⚡ **Paste Long Notices → Get Clean Capsule Tasks in 1 Second**: Drop verbose group messages or emails into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with `OpenAI`, `Claude`, `DeepSeek`, `Qwen`, `Doubao`, `Zhipu GLM`, `Kimi`, `Tencent Hunyuan`, any `Custom (OpenAI-Compatible)` endpoint (keys stored securely in macOS Keychain), or keyless **`Ollama`**.
 - ⌨️ **Quietly Lives in Your Menu Bar (`⌥ + Q`)**: Zero Dock clutter. Summon or dismiss Pinemark right over full-screen apps with `⌥ + Q`, and automatically return keyboard focus to your previous window on close.
 - 🍃 **Calm Left-Rail Projects & Anxiety-Free Routines**: Keep multi-step projects focused by surfacing only **one Next Step** on your home sheet while folding tasks >14 days out. Missed weekly habits (workouts, reading) stay in calm muted ink—never flagged in alarming red.
 - 💳 **Monthly Routines & Automatic Installment Countdown**: Check off a monthly installment once to automatically deduct remaining periods and balance, and **auto-stop** when the final payment is cleared.
@@ -76,15 +76,20 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
   - 🔑 **Buy Lifetime License**: [Purchase via Official Store](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24/7 Instant License Key Claim**: [https://pinemark-51o.pages.dev/claim.html](https://pinemark-51o.pages.dev/claim.html)
 
-### Latest Release Verification (`v1.20.2`)
-- **Universal DMG**: `Pinemark-1.20.2-Universal.dmg`
-  - **SHA-256**: `975959157f46e311345c1837040339dd3750d26d403c0ca32a8d3cf720f6fc13`
-- **In-App Update ZIP**: `Pinemark-1.20.2-Universal.zip`
-  - **SHA-256**: `5e0f642c365e2000007edad20345860379b854d080fea5ed03a0711b01507322`
+### Latest Release Verification (`v1.20.3`)
+- **Universal DMG**: `Pinemark-1.20.3-Universal.dmg`
+  - **SHA-256**: `17e717bf78fe4e72adac778dc9580380e329b7fb61abae7b85d38e407aed4b53`
+- **In-App Update ZIP**: `Pinemark-1.20.3-Universal.zip`
+  - **SHA-256**: `79ed6617ea490571ecc69a7652a9139cc222452a10ade1756180568bbbff57fd`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.20.3` (2026-12-22)
+- Renamed `Local Ollama` to plain **`Ollama`** and added built-in presets for **Qwen** (Alibaba DashScope), **Doubao** (Volcengine Ark), **Zhipu GLM**, **Kimi** (Moonshot), and **Tencent Hunyuan**
+- Added a **Custom (OpenAI-Compatible)** provider for OpenRouter, Gemini, SiliconFlow, MiniMax, and custom gateways
+- Made model names customizable per provider (including Doubao `ep-…` endpoint IDs) with one-click reset and automatic `<think>` tag stripping
 
 ### `v1.20.2` (2026-12-22)
 - Enforced strict single-entry **Topics**: non-next-step subtasks now stay cleanly inside their Topic even when given a due date, never cluttering **Up Next** or **Upcoming** (recurring subtasks still appear in **Routines**)
