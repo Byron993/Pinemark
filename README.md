@@ -5,12 +5,12 @@
 
   **One sheet of paper, for calmer tasks on macOS.**
 
-  **3.7 MB Native macOS Menu Bar Taskbook · 6 Calm Paper Palettes · AI Notice Digest · 100% Local Plain-Text Storage**
+  **3.2 MB Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.19.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemark-51o.pages.dev/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemark-51o.pages.dev/?lang=en)
-  [![Size](https://img.shields.io/badge/DMG-3.7%20MB-7D533C?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Size](https://img.shields.io/badge/DMG-3.2%20MB-7D533C?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
 
   <p>
     <strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a>
@@ -18,8 +18,8 @@
 
   <p>
     <a href="https://pinemark-51o.pages.dev/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.19.1-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.19.1-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.1-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.1-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -30,15 +30,15 @@
 
 Most to-do apps today feel like a second job—hundreds of megabytes of Electron bloat, aggressive red overdue badges, mandatory cloud accounts, and recurring monthly subscriptions.
 
-**Pinemark** is a featherweight (**3.7 MB** Universal binary) native macOS menu bar taskbook crafted for calm, focused daily work and life across Apple Silicon (`M1–M6`) and Intel Macs:
+**Pinemark** is a featherweight (**3.2 MB** Universal binary) native macOS menu bar taskbook crafted for calm, focused daily work and life across Apple Silicon (`M1–M6`) and Intel Macs:
 
-- 🎨 **6 Serene Paper Color Palettes**: Switch effortlessly among **Pine, Sakura, Oat Latte, Sea Salt, Lavender, and Peach**—complete with coordinated warm paper backgrounds, card surfaces, and subtle ink dividers.
+- 🎨 **6 Pure Paper Palettes + System / Light / Dark Mode**: Switch effortlessly among **Pine, Sakura, Oat Latte, Sea Salt, Lavender, and Peach** in both light and dark appearances—rendered with macOS built-in `SF Pro`, `PingFang SC`, and tabular `SF Pro Rounded` typography in crisp independent rounded cards.
 - ⚡ **Paste Long Notices → Get Clean Capsule Tasks in 1 Second**: Drop verbose group messages or emails into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with your own `DeepSeek` or `OpenAI` API key (stored securely in macOS Keychain) or **100% free & offline via local `Ollama`**.
 - ⌨️ **Quietly Lives in Your Menu Bar (`⌥ + Q`)**: Zero Dock clutter. Summon or dismiss Pinemark right over full-screen apps with `⌥ + Q`, and automatically return keyboard focus to your previous window on close.
 - 🍃 **Calm Left-Rail Projects & Anxiety-Free Routines**: Keep multi-step projects focused by surfacing only **one Next Step** on your home sheet while folding tasks >14 days out. Missed weekly habits (workouts, reading) stay in calm muted ink—never flagged in alarming red.
 - 💳 **Monthly Routines & Automatic Installment Countdown**: Check off a monthly installment once to automatically deduct remaining periods and balance, and **auto-stop** when the final payment is cleared.
 - 🛡️ **100% Local Plain-Text JSON & Free iCloud Sync**: No sign-up, no telemetry, no cloud lock-in. Tasks live as plain `JSON` on your Mac (with one-click `JSON` / `Markdown` export and backup import/export). Point the data folder to `iCloud Drive` to sync seamlessly across two Macs.
-- 🌍 **Full Native English & Simplified Chinese UI**: Automatically follows your macOS system language or switches manually anytime.
+- 🌍 **Full Native English & Simplified Chinese UI + Built-in Software Update**: Automatically follows your macOS system language or switches manually anytime, and includes one-click in-app Software Updates verified by SHA-256, Bundle ID, and code signature.
 
 ---
 
@@ -76,13 +76,25 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
   - 🔑 **Buy Lifetime License**: [Purchase via Official Store](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24/7 Instant License Key Claim**: [https://pinemark-51o.pages.dev/claim.html](https://pinemark-51o.pages.dev/claim.html)
 
-### Latest Release Verification (`v1.19.1`)
-- **Package**: `Pinemark-1.19.1-Universal.dmg`
-- **SHA-256**: `11ff54309c9859da8468b935eb0a707ea31880f695028813482921cb9fcc5958`
+### Latest Release Verification (`v1.20.1`)
+- **Universal DMG**: `Pinemark-1.20.1-Universal.dmg` (`3.2 MB`)
+  - **SHA-256**: `7d1115665cf1afeed4350a49849e5a1c49751fb7a59f2dc6a94fd4c7536dae63`
+- **In-App Update ZIP**: `Pinemark-1.20.1-Universal.zip` (`3.0 MB`)
+  - **SHA-256**: `37957e2e485c4aca2328680c51788c27eedb02ebfc1f2ba3c34ed751f53cd15e`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.20.1` (2026-12-22)
+- Upgraded **Up Next** and **Routines** to independent rounded card grouping (`7pt` spacing): adjacent plain tasks share one clean card, while each date/topic left-rail block and **Weekly** / **Monthly** section stands in its own card
+- Redesigned macOS **Settings** into Apple-native inset grouped cards with a sticky header (including version pill) & Done footer, pinning **Software Update** right at the top
+- Unified Settings typography (`13pt` labels / `12pt` live summaries / `11.5pt` hints) and made License, Shortcuts, Upcoming Horizon, Local Storage, and Smart Summary cleanly collapsible
+
+### `v1.20.0` (2026-12-22)
+- Refreshed Apple-native macOS UI with a sticky hairline header, hoverable squircle actions, native `SF Pro` + tabular `SF Pro Rounded` typography, and SF Symbols link/phone pills
+- Added **System / Light / Dark** native appearance switching across the popover and sheets, and unified all 6 palettes into pure single-color themes
+- Built in zero-dependency **Software Update** with silent startup checks, Settings badge dot, SHA-256 + Bundle ID + codesign verification, and one-click atomic replace & relaunch
 
 ### `v1.19.1` (2026-12-21)
 - Upgraded AI Smart Summary with a strict *What / Where / When* rule and deterministic fallbacks for physical venues and cutoff clock times

@@ -5,12 +5,12 @@
 
   **一页宣纸，安静管好待办。**
 
-  **3.7 MB Mac 原生菜单栏待办助手 · 6 款低饱和宣纸配色 · AI 群通知摘要 · 中英双语 · 100% 本地明文存储**
+  **3.2 MB Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.19.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemark-51o.pages.dev)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemark-51o.pages.dev)
-  [![Size](https://img.shields.io/badge/DMG-3.7%20MB-7D533C?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Size](https://img.shields.io/badge/DMG-3.2%20MB-7D533C?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
 
   <p>
     <a href="./README.md">English</a> · <strong>简体中文</strong>
@@ -18,8 +18,8 @@
 
   <p>
     <a href="https://pinemark-51o.pages.dev"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.19.1-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.19.1-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.1-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.1-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -30,15 +30,15 @@
 
 日常用 Mac 办公、回工作群、推进多线程项目和安排生活琐事时，市面上的待办软件往往要么几百兆占内存，要么满屏红字催命，还要按月交订阅费。
 
-**Pinemark** 是一款采用纯原生架构打磨的 **macOS 菜单栏宣纸待办助手**（通用版安装包仅 **3.7 MB**，同时支持 Apple Silicon `M1–M6` 与 `Intel` 全系 Mac）：
+**Pinemark** 是一款采用纯原生架构打磨的 **macOS 菜单栏宣纸待办助手**（通用版安装包仅 **3.2 MB**，同时支持 Apple Silicon `M1–M6` 与 `Intel` 全系 Mac）：
 
-- 🎨 **6 款低饱和护眼宣纸主题色**：内置 **松叶青、樱花粉、燕麦拿铁、海盐蓝、薰衣草、蜜桃橘**，纸张底色与分割线全局联动。
+- 🎨 **6 款纯净单色宣纸主题 + 跟随系统 / 浅色 / 深色外观**：内置 **松叶青、樱花粉、燕麦拿铁、海盐蓝、薰衣草、蜜桃橘**，全界面采用 macOS 原生 `SF Pro` + 苹方 + `SF Pro Rounded` 等宽数字字体与独立圆角分卡排版。
 - ⚡ **工作群长通知 → 1 秒浓缩成待办胶囊**：将几百字群通知直接粘贴进「智能摘要」，自动精准提炼**时间、实体地点与待办事项**，长网址与联系电话自动折叠为可一键点击/复制的胶囊。支持自配 `DeepSeek`、`OpenAI`（密钥安全存于本机 macOS 钥匙串），亦支持直连本机免费 **`Ollama`** 100% 离线摘要。
 - ⌨️ **平时隐身菜单栏，`⌥ + Q` 呼之即来**：无 Dock 图标打扰；全屏办公时原位秒开秒收，收起后自动将键盘焦点归还给上一个窗口，完全不断思路。
 - 🍃 **反焦虑「左轨手账」与习惯不标红**：多线程大项目首页只保留当前 1 个「下一步」，远期安排自动收起不刷屏；每周运动、阅读等日常习惯即使漏打卡也始终保持平静灰字，绝不标红制造焦虑。
 - 💳 **每月例行 & 账单分期自动倒数**：勾选完成一次自动扣减剩余期数与待还金额（如 `本期 ¥800 · 剩 3 期 / 待还 ¥2,400`），尾期结清后**自动停止循环**。
 - 🛡️ **100% 本地明文隐私 & iCloud 双机同步**：无需注册登录，所有数据以明文 `JSON` 保存在本机（支持一键导出 `JSON` / `Markdown` 与备份导入导出）；将数据目录选入 `iCloud Drive` 即可在办公室与家里的两台 Mac 间免费自动同步。
-- 🌍 **原生中 / EN 双语界面**：支持跟随 macOS 系统语言或手动一键切换简体中文 / 纯净 English 界面。
+- 🌍 **原生中 / EN 双语界面 & 内置一键软件更新**：支持跟随 macOS 系统语言或手动一键切换；内置零依赖自动更新，支持 SHA-256 + Bundle ID + 代码签名三重校验并一键替换重启。
 
 ---
 
@@ -76,13 +76,25 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemark-51o.pages.dev/claim.html](https://pinemark-51o.pages.dev/claim.html)
 
-### 最新版本校验 (`v1.19.1`)
-- **安装包**：`Pinemark-1.19.1-Universal.dmg`
-- **SHA-256**：`11ff54309c9859da8468b935eb0a707ea31880f695028813482921cb9fcc5958`
+### 最新版本校验 (`v1.20.1`)
+- **通用版安装包**：`Pinemark-1.20.1-Universal.dmg`（`3.2 MB`）
+  - **SHA-256**：`7d1115665cf1afeed4350a49849e5a1c49751fb7a59f2dc6a94fd4c7536dae63`
+- **应用内更新包**：`Pinemark-1.20.1-Universal.zip`（`3.0 MB`）
+  - **SHA-256**：`37957e2e485c4aca2328680c51788c27eedb02ebfc1f2ba3c34ed751f53cd15e`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.1` (2026-12-22)
+- 「待完成」与「周期例行」升级为独立圆角分卡排版（`7pt` 呼吸间距）：连续无左轨普通待办自动并卡，日期/主题聚合块及「每周」「每月」各自独立成卡，层次更清爽
+- 重构 macOS 设置面板为苹果原生分组卡片风格：固定顶栏（含版本号胶囊）与底部「完成」操作栏，「软件更新」置顶一目了然
+- 统一设置页字号层级（标签 `13pt` / 摘要 `12pt` / 说明 `11.5pt`），并将授权与激活、快捷键、未来待办阈值、本地数据与备份、智能摘要升级为带实时状态摘要的可折叠面板
+
+### `v1.20.0` (2026-12-22)
+- 全面焕新苹果原生质感 UI：吸顶常驻顶栏与悬停图标按钮、版本号移入设置页，正文采用原生 `SF Pro` + 苹方字体、数字采用 `SF Pro Rounded` 等宽字体，链接与电话胶囊升级为 SF Symbols 矢量图标
+- 新增「跟随系统 / 浅色 / 深色」三档原生外观实时切换，6 套主题色全面统一为纯净单色系
+- 内置零依赖「软件更新」一键自动更新：启动静默检测、设置齿轮红点提示，支持 SHA-256 + Bundle ID + 代码签名三重校验并自动替换重启
 
 ### `v1.19.1` (2026-12-21)
 - 智能摘要升级「时间、地点、做什么」三要素铁律与确定性兜底，精准保留楼栋/房间等实体地点与具体截止时刻
