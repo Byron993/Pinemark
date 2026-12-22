@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.2-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemark-51o.pages.dev)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemark-51o.pages.dev)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemark-51o.pages.dev"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.1-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.1-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.2-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.2-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -76,15 +76,20 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemark-51o.pages.dev/claim.html](https://pinemark-51o.pages.dev/claim.html)
 
-### 最新版本校验 (`v1.20.1`)
-- **通用版安装包**：`Pinemark-1.20.1-Universal.dmg`
-  - **SHA-256**：`7d1115665cf1afeed4350a49849e5a1c49751fb7a59f2dc6a94fd4c7536dae63`
-- **应用内更新包**：`Pinemark-1.20.1-Universal.zip`
-  - **SHA-256**：`37957e2e485c4aca2328680c51788c27eedb02ebfc1f2ba3c34ed751f53cd15e`
+### 最新版本校验 (`v1.20.2`)
+- **通用版安装包**：`Pinemark-1.20.2-Universal.dmg`
+  - **SHA-256**：`975959157f46e311345c1837040339dd3750d26d403c0ca32a8d3cf720f6fc13`
+- **应用内更新包**：`Pinemark-1.20.2-Universal.zip`
+  - **SHA-256**：`5e0f642c365e2000007edad20345860379b854d080fea5ed03a0711b01507322`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.2` (2026-12-22)
+- 严格「主题单入口」规则：未设为「下一步」的主题子任务即使填写了截止日期，也只安静留在主题详情里，不再侵占首页「待完成」与「未来待办」（循环子任务仍正常进入「周期例行」）
+- 升级左轨「主题」分卡优先规则：所有主题的「下一步」（无论有无截止日期）统一收拢进左轨「主题」块，并在行内清晰展示截止日期 / 今天到期 / 逾期状态
+- 从 0 选定新「下一步」时保持「主题」左轨块在首页原位不变，并直接插入主题块最上方（第 ① 位），告别带日期子任务跳顶打乱首页排序
 
 ### `v1.20.1` (2026-12-22)
 - 「待完成」与「周期例行」升级为独立圆角分卡排版（`7pt` 呼吸间距）：连续无左轨普通待办自动并卡，日期/主题聚合块及「每周」「每月」各自独立成卡，层次更清爽

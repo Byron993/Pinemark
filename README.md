@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.2-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemark-51o.pages.dev/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemark-51o.pages.dev/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemark-51o.pages.dev/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.1-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.1-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.2-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.2-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -76,15 +76,20 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
   - 🔑 **Buy Lifetime License**: [Purchase via Official Store](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24/7 Instant License Key Claim**: [https://pinemark-51o.pages.dev/claim.html](https://pinemark-51o.pages.dev/claim.html)
 
-### Latest Release Verification (`v1.20.1`)
-- **Universal DMG**: `Pinemark-1.20.1-Universal.dmg`
-  - **SHA-256**: `7d1115665cf1afeed4350a49849e5a1c49751fb7a59f2dc6a94fd4c7536dae63`
-- **In-App Update ZIP**: `Pinemark-1.20.1-Universal.zip`
-  - **SHA-256**: `37957e2e485c4aca2328680c51788c27eedb02ebfc1f2ba3c34ed751f53cd15e`
+### Latest Release Verification (`v1.20.2`)
+- **Universal DMG**: `Pinemark-1.20.2-Universal.dmg`
+  - **SHA-256**: `975959157f46e311345c1837040339dd3750d26d403c0ca32a8d3cf720f6fc13`
+- **In-App Update ZIP**: `Pinemark-1.20.2-Universal.zip`
+  - **SHA-256**: `5e0f642c365e2000007edad20345860379b854d080fea5ed03a0711b01507322`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.20.2` (2026-12-22)
+- Enforced strict single-entry **Topics**: non-next-step subtasks now stay cleanly inside their Topic even when given a due date, never cluttering **Up Next** or **Upcoming** (recurring subtasks still appear in **Routines**)
+- Prioritized the left-rail **Topics** card: every topic's **Next Step** (dated or undated) groups into the **Topics** card and shows its due date / today / overdue status inline
+- Selecting a new **Next Step** from 0 inserts it directly at `#1` of the **Topics** card while keeping the **Topics** card's rank in **Up Next** untouched
 
 ### `v1.20.1` (2026-12-22)
 - Upgraded **Up Next** and **Routines** to independent rounded card grouping (`7pt` spacing): adjacent plain tasks share one clean card, while each date/topic left-rail block and **Weekly** / **Monthly** section stands in its own card
