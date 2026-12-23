@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.0-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.0-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.0-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.1-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.1-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -77,15 +77,19 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.21.0`)
-- **通用版安装包**：`Pinemark-1.21.0-Universal.dmg`
-  - **SHA-256**：`07c5967b623e9483c415b5ba058bde472800a5259c27fbb27996e6835fa6ea98`
-- **应用内更新包**：`Pinemark-1.21.0-Universal.zip`
-  - **SHA-256**：`452de69a051566e8158cce65a1cd26ec6167796b335c1a73b72fc71d40e20a99`
+### 最新版本校验 (`v1.21.1`)
+- **通用版安装包**：`Pinemark-1.21.1-Universal.dmg`
+  - **SHA-256**：`f0e50002eb272f1226fd5eb2dbd6a9332b8348b2ecbb927677363d2cce13086d`
+- **应用内更新包**：`Pinemark-1.21.1-Universal.zip`
+  - **SHA-256**：`f68e21b171a690f188daf824647bb23c95ef70888272e991b9eb561b4a0ee345`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.21.1` (2026-12-23)
+- 设置面板全部开关升级为 macOS 原生右对齐胶囊滑轨开关并自动跟随主题色着色
+- 全面精简中英文设置说明并移除多余括号注释，按 Apple 原生 HIG 风格润色英文表达
 
 ### `v1.21.0` (2026-12-23)
 - 新增原生**苹果日历联动（`EventKit`）**：在苹果日历中维护独立的 `Pinemark` 专属日历（绝不改动其他日历，开启 iCloud 自动同步至 iPhone / iPad / Apple Watch）；带时刻待办按真实起止时段或默认时长生成时间块，纯日期待办生成全天事件，每周/每日例行自动铺满 60 天滑动窗口、每月例行展开 3 个月（分期自动按剩余期数封顶），已完成任务默认标 `✓` 保留近 90 天便于复盘

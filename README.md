@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.0-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.0-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.0-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.1-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.1-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -77,15 +77,19 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
   - 🔑 **Buy Lifetime License**: [Purchase via Official Store (Creem)](https://www.creem.io/product/prod_3JwQP2GcZWUOdND05rBQE6)
   - 🧾 **24/7 Instant License Key Claim**: [https://pinemarkapp.com/claim.html?lang=en](https://pinemarkapp.com/claim.html?lang=en)
 
-### Latest Release Verification (`v1.21.0`)
-- **Universal DMG**: `Pinemark-1.21.0-Universal.dmg`
-  - **SHA-256**: `07c5967b623e9483c415b5ba058bde472800a5259c27fbb27996e6835fa6ea98`
-- **In-App Update ZIP**: `Pinemark-1.21.0-Universal.zip`
-  - **SHA-256**: `452de69a051566e8158cce65a1cd26ec6167796b335c1a73b72fc71d40e20a99`
+### Latest Release Verification (`v1.21.1`)
+- **Universal DMG**: `Pinemark-1.21.1-Universal.dmg`
+  - **SHA-256**: `f0e50002eb272f1226fd5eb2dbd6a9332b8348b2ecbb927677363d2cce13086d`
+- **In-App Update ZIP**: `Pinemark-1.21.1-Universal.zip`
+  - **SHA-256**: `f68e21b171a690f188daf824647bb23c95ef70888272e991b9eb561b4a0ee345`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.21.1` (2026-12-23)
+- Upgraded all **Settings** toggles to native macOS pill switches tinted to your active theme palette
+- Streamlined Chinese & idiomatic Apple-style English copy across every Settings section
 
 ### `v1.21.0` (2026-12-23)
 - Added **Native Apple Calendar Sync (`EventKit`)**: maintains a dedicated `Pinemark` calendar without touching your other calendars (syncing automatically to iPhone, iPad, and Apple Watch via iCloud), mapping timed tasks to accurate time blocks, dated tasks to all-day events, weekly/daily routines across a 60-day rolling horizon, monthly installments up to payoff, and retaining completed tasks with `✓` for 90 days for weekly/monthly review
