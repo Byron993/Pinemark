@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.1-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.2-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.1-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.1-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.2-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.2-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -77,15 +77,19 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.21.1`)
-- **通用版安装包**：`Pinemark-1.21.1-Universal.dmg`
-  - **SHA-256**：`f0e50002eb272f1226fd5eb2dbd6a9332b8348b2ecbb927677363d2cce13086d`
-- **应用内更新包**：`Pinemark-1.21.1-Universal.zip`
-  - **SHA-256**：`f68e21b171a690f188daf824647bb23c95ef70888272e991b9eb561b4a0ee345`
+### 最新版本校验 (`v1.21.2`)
+- **通用版安装包**：`Pinemark-1.21.2-Universal.dmg`
+  - **SHA-256**：`948d02d0fecf15575ee5480faaaba7ab7388f8522a4959fbd7fd122b076c4c8c`
+- **应用内更新包**：`Pinemark-1.21.2-Universal.zip`
+  - **SHA-256**：`05e040c47dc6c2ddb815e6121f3c574006471864e376790be095ff8d18185f81`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.21.2` (2026-12-24)
+- **菜单栏图标默认靠右常显**：图标默认站位在第三方区域最右侧（紧挨控制中心，不影响系统右侧图标与弹窗右侧显示），防止 MacBook 刘海屏或多图标环境下被挤掉隐藏；若此前已手动按住 `⌘` 拖动过位置则自动保留，绝不覆盖
+- **新增「在程序坞显示图标」滑轨开关**：在 **设置 → 交互与通知** 按需开启后常驻程序坞，支持点击程序坞图标或 `⌘+Tab` 随时呼出，同时补齐标准应用主菜单且不绑定 `⌘Q` 防止误退出
 
 ### `v1.21.1` (2026-12-23)
 - 设置面板全部开关升级为 macOS 原生右对齐胶囊滑轨开关并自动跟随主题色着色
