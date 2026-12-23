@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.9-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.0-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.9-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.9-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.0-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.0-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -37,6 +37,7 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
 - 🍃 **Calm Left-Rail Projects & Anxiety-Free Routines**: Keep multi-step projects focused by surfacing only **one Next Step** on your home sheet while folding tasks >14 days out. Missed weekly habits (workouts, reading) stay in calm muted ink—never flagged in alarming red.
 - 💳 **Monthly Routines & Automatic Installment Countdown**: Check off a monthly installment once to automatically deduct remaining periods and balance, and **auto-stop** when the final payment is cleared.
 - 🛡️ **100% Local Plain-Text JSON & Free iCloud Sync**: No sign-up, no telemetry, no cloud lock-in. Tasks live as plain `JSON` on your Mac (with one-click `JSON` / `Markdown` export and backup import/export). Point the data folder to `iCloud Drive` to sync seamlessly across two Macs.
+- 📅 **Native Apple Calendar Sync & Conflict Warnings**: Optionally sync dated and timed tasks into a dedicated `Pinemark` Apple Calendar (automatically synced to iPhone, iPad, and Apple Watch over iCloud), spot scheduling overlaps right as you pick a date/time, and view Today’s Calendar events right above Up Next.
 - 🌍 **Full Native English & Simplified Chinese UI + Built-in Software Update**: Automatically follows your macOS system language or switches manually anytime, and includes one-click in-app Software Updates verified by SHA-256, Bundle ID, and code signature.
 
 ---
@@ -76,15 +77,20 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
   - 🔑 **Buy Lifetime License**: [Purchase via Official Store (Creem)](https://www.creem.io/product/prod_3JwQP2GcZWUOdND05rBQE6)
   - 🧾 **24/7 Instant License Key Claim**: [https://pinemarkapp.com/claim.html?lang=en](https://pinemarkapp.com/claim.html?lang=en)
 
-### Latest Release Verification (`v1.20.9`)
-- **Universal DMG**: `Pinemark-1.20.9-Universal.dmg`
-  - **SHA-256**: `6b3222df0c0cc1d95ad48ef9dfe8701943064d6c221be01b9ead42cb16a208c9`
-- **In-App Update ZIP**: `Pinemark-1.20.9-Universal.zip`
-  - **SHA-256**: `3ad4a303f3189921e31ebe1a65f03f9e0c5327cb714a819dcf30dadd5864359e`
+### Latest Release Verification (`v1.21.0`)
+- **Universal DMG**: `Pinemark-1.21.0-Universal.dmg`
+  - **SHA-256**: `07c5967b623e9483c415b5ba058bde472800a5259c27fbb27996e6835fa6ea98`
+- **In-App Update ZIP**: `Pinemark-1.21.0-Universal.zip`
+  - **SHA-256**: `452de69a051566e8158cce65a1cd26ec6167796b335c1a73b72fc71d40e20a99`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.21.0` (2026-12-23)
+- Added **Native Apple Calendar Sync (`EventKit`)**: maintains a dedicated `Pinemark` calendar without touching your other calendars (syncing automatically to iPhone, iPad, and Apple Watch via iCloud), mapping timed tasks to accurate time blocks, dated tasks to all-day events, weekly/daily routines across a 60-day rolling horizon, monthly installments up to payoff, and retaining completed tasks with `✓` for 90 days for weekly/monthly review
+- Added live **same-day workload & time-overlap warnings** when scheduling tasks (checking upcoming tasks, routines, and external Apple Calendar events), plus an optional collapsible **Today’s Calendar** card and one-click Calendar button in the header
+- Polished **Settings** with native macOS pill switches tinted to your active palette and streamlined bilingual Chinese & idiomatic English copy across every section
 
 ### `v1.20.9` (2026-12-23)
 - Polished **English AI Smart Summary** reliability: punctuation-insensitive location deduplication prevents duplicate suffixes like `(Building 4, Room 302) (Location: Building 4 Room 302)`, added `closes / ends / expires` deadline detection so closing times become `(due HH:MM)` instead of start reminders, and added US/UK street address fallback extraction (e.g. `450 Sutter St Suite 1200`)

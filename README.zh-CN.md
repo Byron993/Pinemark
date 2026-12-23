@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.9-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.0-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.9-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.9-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.0-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.0-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -37,6 +37,7 @@
 - 🍃 **反焦虑「左轨手账」与习惯不标红**：多线程大项目首页只保留当前 1 个「下一步」，远期安排自动收起不刷屏；每周运动、阅读等日常习惯即使漏打卡也始终保持平静灰字，绝不标红制造焦虑。
 - 💳 **每月例行 & 账单分期自动倒数**：勾选完成一次自动扣减剩余期数与待还金额（如 `本期 ¥800 · 剩 3 期 / 待还 ¥2,400`），尾期结清后**自动停止循环**。
 - 🛡️ **100% 本地明文隐私 & iCloud 双机同步**：无需注册登录，所有数据以明文 `JSON` 保存在本机（支持一键导出 `JSON` / `Markdown` 与备份导入导出）；将数据目录选入 `iCloud Drive` 即可在办公室与家里的两台 Mac 间免费自动同步。
+- 📅 **原生苹果日历联动 & 时间冲突预警**：按需开启后在苹果日历中维护独立的 `Pinemark` 专属日历（开启 iCloud 自动同步至 iPhone / iPad / Apple Watch），周/月视图全局排期与复盘一目了然；新建与编辑选日期/时刻时即时提示当日日程密度与撞车冲突，首页顶部可选展示「今日日历」。
 - 🌍 **原生中 / EN 双语界面 & 内置一键软件更新**：支持跟随 macOS 系统语言或手动一键切换；内置零依赖自动更新，支持 SHA-256 + Bundle ID + 代码签名三重校验并一键替换重启。
 
 ---
@@ -76,15 +77,20 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.20.9`)
-- **通用版安装包**：`Pinemark-1.20.9-Universal.dmg`
-  - **SHA-256**：`6b3222df0c0cc1d95ad48ef9dfe8701943064d6c221be01b9ead42cb16a208c9`
-- **应用内更新包**：`Pinemark-1.20.9-Universal.zip`
-  - **SHA-256**：`3ad4a303f3189921e31ebe1a65f03f9e0c5327cb714a819dcf30dadd5864359e`
+### 最新版本校验 (`v1.21.0`)
+- **通用版安装包**：`Pinemark-1.21.0-Universal.dmg`
+  - **SHA-256**：`07c5967b623e9483c415b5ba058bde472800a5259c27fbb27996e6835fa6ea98`
+- **应用内更新包**：`Pinemark-1.21.0-Universal.zip`
+  - **SHA-256**：`452de69a051566e8158cce65a1cd26ec6167796b335c1a73b72fc71d40e20a99`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.21.0` (2026-12-23)
+- 新增原生**苹果日历联动（`EventKit`）**：在苹果日历中维护独立的 `Pinemark` 专属日历（绝不改动其他日历，开启 iCloud 自动同步至 iPhone / iPad / Apple Watch）；带时刻待办按真实起止时段或默认时长生成时间块，纯日期待办生成全天事件，每周/每日例行自动铺满 60 天滑动窗口、每月例行展开 3 个月（分期自动按剩余期数封顶），已完成任务默认标 `✓` 保留近 90 天便于复盘
+- 新增新建/编辑待办时的**当日日程密度提示与时间冲突预警**（同步感知未来待办、周期例行与外部苹果日历会议），并支持在首页顶部可选展示「今日日历」折叠卡及顶栏一键打开苹果日历
+- 全面精修设置面板视觉与中英双语文案：所有开关升级为 macOS 原生右对齐胶囊滑轨开关并跟随主题色着色，精简各模块说明并按苹果原生风格润色英文表达
 
 ### `v1.20.9` (2026-12-23)
 - 全面打磨海外与英文场景下的**智能摘要**精度：地点查重忽略标点差异（消除诸如 `(Building 4, Room 302) (Location: Building 4 Room 302)` 重复拼接），新增 `closes / ends / expires` 英文截止动词识别（准确转为截止时刻而非提前 20 分钟开始提醒），并补齐欧美街道门牌地址兜底提取（如 `450 Sutter St Suite 1200`）
