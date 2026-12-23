@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.7-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.8-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.7-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.7-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.8-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.8-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -76,15 +76,19 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.20.7`)
-- **通用版安装包**：`Pinemark-1.20.7-Universal.dmg`
-  - **SHA-256**：`5c37e717a4562698743e2043214fd401c69a0942f25c747d4c16561ad52b75b8`
-- **应用内更新包**：`Pinemark-1.20.7-Universal.zip`
-  - **SHA-256**：`894e4f43976dd0253c07112b38df093dfd3e91553166b39044f078202f8a6da6`
+### 最新版本校验 (`v1.20.8`)
+- **通用版安装包**：`Pinemark-1.20.8-Universal.dmg`
+  - **SHA-256**：`a8cfe9f3c9fa8392588697fb8633bbd9bf9bd37c2a3ec61b46f5c37aad4eda06`
+- **应用内更新包**：`Pinemark-1.20.8-Universal.zip`
+  - **SHA-256**：`3b2b45dd0dc8595c59bf9128cc709f0af49de6a80035bb7cd3d395350a9e31d2`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.8` (2026-12-23)
+- 彻底修复自动更新时因「设置」模态弹窗阻挡退出导致旧进程滞留出现双菜单栏图标的问题：更新前主动关闭模态弹窗并兜底退出，同时加入单实例守卫与按内核安装时间自动清理旧进程机制
+- 新增绑定本机硬件指纹（`IOPlatformUUID`）的 `AES-256-GCM` 加密本地保险库（`0600` 仅本用户可读）替代传统登录钥匙串存储授权凭证与 AI API Key，彻底消除自动更新后 macOS 钥匙串反复弹出登录密码验证框的问题
 
 ### `v1.20.7` (2026-12-23)
 - 全面增强**智能摘要**对本地小模型（如 Ollama `qwen2.5:3b` / `llama3.2`）与全系云端模型的日期与时刻解析稳定性：系统提示词自动注入当天星期（如 `2026-12-23（周三）`），Ollama 请求锁定 `temperature=0` 消除随机漏填与算错星期

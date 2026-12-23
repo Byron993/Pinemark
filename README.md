@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.7-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.8-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.7-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.7-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.8-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.8-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -76,15 +76,19 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
   - 🔑 **Buy Lifetime License**: [Purchase via Official Store](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24/7 Instant License Key Claim**: [https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### Latest Release Verification (`v1.20.7`)
-- **Universal DMG**: `Pinemark-1.20.7-Universal.dmg`
-  - **SHA-256**: `5c37e717a4562698743e2043214fd401c69a0942f25c747d4c16561ad52b75b8`
-- **In-App Update ZIP**: `Pinemark-1.20.7-Universal.zip`
-  - **SHA-256**: `894e4f43976dd0253c07112b38df093dfd3e91553166b39044f078202f8a6da6`
+### Latest Release Verification (`v1.20.8`)
+- **Universal DMG**: `Pinemark-1.20.8-Universal.dmg`
+  - **SHA-256**: `a8cfe9f3c9fa8392588697fb8633bbd9bf9bd37c2a3ec61b46f5c37aad4eda06`
+- **In-App Update ZIP**: `Pinemark-1.20.8-Universal.zip`
+  - **SHA-256**: `3b2b45dd0dc8595c59bf9128cc709f0af49de6a80035bb7cd3d395350a9e31d2`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.20.8` (2026-12-23)
+- Fixed older instances lingering after in-app auto-updates when the Settings modal sheet blocked `NSApp.terminate`: now dismisses modal sheets cleanly with an exit fallback, hardens installer process cleanup, and enforces a single-instance menu bar guard
+- Replaced legacy Login Keychain reads/writes for license state and AI API keys with a hardware-bound `AES-256-GCM` encrypted local vault (`0600` owner-only, tied to `IOPlatformUUID`), permanently eliminating repeated macOS Keychain password prompts after every auto-update
 
 ### `v1.20.7` (2026-12-23)
 - Improved **AI Smart Summary** date & time extraction across both lightweight local Ollama models (e.g. `qwen2.5:3b`, `llama3.2`) and flagship cloud models by injecting today's weekday into system prompts and locking `temperature=0` on Ollama requests
