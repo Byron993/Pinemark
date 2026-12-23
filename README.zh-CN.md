@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.4-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.5-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.4-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.4-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.5-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.5-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -76,15 +76,19 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.20.4`)
-- **通用版安装包**：`Pinemark-1.20.4-Universal.dmg`
-  - **SHA-256**：`a73a90f4a850c96bd118834d7e13bd047ac24ef0303d2285197637c3d9810b4b`
-- **应用内更新包**：`Pinemark-1.20.4-Universal.zip`
-  - **SHA-256**：`ef1b8357547856d12d9f45a9a002c30da6c0129d9b60347f097c9b12c1ed8ca0`
+### 最新版本校验 (`v1.20.5`)
+- **通用版安装包**：`Pinemark-1.20.5-Universal.dmg`
+  - **SHA-256**：`d3210dd4f3629a9c2a62b9fd238eca9a5df004fa97e8a6d8506f4d966c055f41`
+- **应用内更新包**：`Pinemark-1.20.5-Universal.zip`
+  - **SHA-256**：`e0fa8e2208e911d9ac7a49f087ab0453045c633d2422ca3553aeae2b3206adb1`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.5` (2026-12-23)
+- 修复激活码输入框粘贴多行文本或整段购买通知时因隐藏换行拼接导致的 400 激活失败，现可自动精准提取首枚 `PMK-XXXX-XXXX-XXXX` 激活码
+- 优化设置页「授权与激活」反馈位置与窗口最小高度：报错与激活状态直接展示在输入框正下方，不再被滚动区底部裁切
 
 ### `v1.20.4` (2026-12-23)
 - 全面切换至自有直连域名（`https://api.pinemarkapp.com` 激活接口与 `https://pinemarkapp.com/release.json` 更新源），国内无需梯子即可 100% 直连完成激活与软件更新

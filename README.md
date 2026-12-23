@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.4-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.5-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.4-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.4-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.5-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.5-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -76,15 +76,19 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
   - 🔑 **Buy Lifetime License**: [Purchase via Official Store](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24/7 Instant License Key Claim**: [https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### Latest Release Verification (`v1.20.4`)
-- **Universal DMG**: `Pinemark-1.20.4-Universal.dmg`
-  - **SHA-256**: `a73a90f4a850c96bd118834d7e13bd047ac24ef0303d2285197637c3d9810b4b`
-- **In-App Update ZIP**: `Pinemark-1.20.4-Universal.zip`
-  - **SHA-256**: `ef1b8357547856d12d9f45a9a002c30da6c0129d9b60347f097c9b12c1ed8ca0`
+### Latest Release Verification (`v1.20.5`)
+- **Universal DMG**: `Pinemark-1.20.5-Universal.dmg`
+  - **SHA-256**: `d3210dd4f3629a9c2a62b9fd238eca9a5df004fa97e8a6d8506f4d966c055f41`
+- **In-App Update ZIP**: `Pinemark-1.20.5-Universal.zip`
+  - **SHA-256**: `e0fa8e2208e911d9ac7a49f087ab0453045c633d2422ca3553aeae2b3206adb1`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.20.5` (2026-12-23)
+- Fixed activation failing when pasting multi-line text or an entire purchase email into the single-line key field by smartly extracting the first `PMK-XXXX-XXXX-XXXX` key
+- Moved license activation feedback directly below the input row and enforced a comfortable minimum Settings sheet height so error/status messages are never clipped
 
 ### `v1.20.4` (2026-12-23)
 - Migrated in-app license activation and software update feeds to direct custom domains (`https://api.pinemarkapp.com` & `https://pinemarkapp.com/release.json`) for fast, reliable connectivity worldwide
