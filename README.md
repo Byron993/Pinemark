@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · 6 Pure Paper Palettes · Light/Dark Mode · AI Notice Digest · 100% Local Storage**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.8-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.9-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.8-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.8-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.9-Universal.dmg"><strong>📥 Download Universal DMG (CDN)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.9-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -32,7 +32,7 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
 **Pinemark** is a featherweight Universal native macOS menu bar taskbook crafted for calm, focused daily work and life across Apple Silicon (`M1–M6`) and Intel Macs:
 
 - 🎨 **6 Pure Paper Palettes + System / Light / Dark Mode**: Switch effortlessly among **Pine, Sakura, Oat Latte, Sea Salt, Lavender, and Peach** in both light and dark appearances—rendered with macOS built-in `SF Pro`, `PingFang SC`, and tabular `SF Pro Rounded` typography in crisp independent rounded cards.
-- ⚡ **Paste Long Notices → Get Clean Capsule Tasks in 1 Second**: Drop verbose group messages or emails into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with `OpenAI`, `Claude`, `DeepSeek`, `Qwen`, `Doubao`, `Zhipu GLM`, `Kimi`, `Tencent Hunyuan`, any `Custom (OpenAI-Compatible)` endpoint (keys stored securely in macOS Keychain), or keyless **`Ollama`**.
+- ⚡ **Paste Long Notices → Get Clean Capsule Tasks in 1 Second**: Drop verbose group messages or emails into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with `OpenAI`, `Claude`, `DeepSeek`, `Qwen`, `Doubao`, `Zhipu GLM`, `Kimi`, `Tencent Hunyuan`, any `Custom (OpenAI-Compatible)` endpoint (keys encrypted locally on this Mac), or keyless **`Ollama`**.
 - ⌨️ **Quietly Lives in Your Menu Bar (`⌥ + Q`)**: Zero Dock clutter. Summon or dismiss Pinemark right over full-screen apps with `⌥ + Q`, and automatically return keyboard focus to your previous window on close.
 - 🍃 **Calm Left-Rail Projects & Anxiety-Free Routines**: Keep multi-step projects focused by surfacing only **one Next Step** on your home sheet while folding tasks >14 days out. Missed weekly habits (workouts, reading) stay in calm muted ink—never flagged in alarming red.
 - 💳 **Monthly Routines & Automatic Installment Countdown**: Check off a monthly installment once to automatically deduct remaining periods and balance, and **auto-stop** when the final payment is cleared.
@@ -73,18 +73,23 @@ Most to-do apps today feel like a second job—hundreds of megabytes of Electron
 - **7-Day Full-Featured Free Trial**: No account or credit card required. Even after the trial ends, one-click `JSON` / `Markdown` export and *Reveal in Finder* remain permanently unlocked—your data is never held hostage.
 - **Pay Once, Own Forever**: One-time lifetime purchase with zero subscriptions. **1 license key activates up to 2 Macs simultaneously**, with one-click self-service device unbinding in Settings and 100% offline daily operation.
   - 🌐 **Official Website & Live Interactive Preview**: [https://pinemarkapp.com/?lang=en](https://pinemarkapp.com/?lang=en)
-  - 🔑 **Buy Lifetime License**: [Purchase via Official Store](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
-  - 🧾 **24/7 Instant License Key Claim**: [https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
+  - 🔑 **Buy Lifetime License**: [Purchase via Official Store (Creem)](https://www.creem.io/product/prod_3JwQP2GcZWUOdND05rBQE6)
+  - 🧾 **24/7 Instant License Key Claim**: [https://pinemarkapp.com/claim.html?lang=en](https://pinemarkapp.com/claim.html?lang=en)
 
-### Latest Release Verification (`v1.20.8`)
-- **Universal DMG**: `Pinemark-1.20.8-Universal.dmg`
-  - **SHA-256**: `a8cfe9f3c9fa8392588697fb8633bbd9bf9bd37c2a3ec61b46f5c37aad4eda06`
-- **In-App Update ZIP**: `Pinemark-1.20.8-Universal.zip`
-  - **SHA-256**: `3b2b45dd0dc8595c59bf9128cc709f0af49de6a80035bb7cd3d395350a9e31d2`
+### Latest Release Verification (`v1.20.9`)
+- **Universal DMG**: `Pinemark-1.20.9-Universal.dmg`
+  - **SHA-256**: `6b3222df0c0cc1d95ad48ef9dfe8701943064d6c221be01b9ead42cb16a208c9`
+- **In-App Update ZIP**: `Pinemark-1.20.9-Universal.zip`
+  - **SHA-256**: `3ad4a303f3189921e31ebe1a65f03f9e0c5327cb714a819dcf30dadd5864359e`
 
 ---
 
 ## 📝 Recent Changelog
+
+### `v1.20.9` (2026-12-23)
+- Polished **English AI Smart Summary** reliability: punctuation-insensitive location deduplication prevents duplicate suffixes like `(Building 4, Room 302) (Location: Building 4 Room 302)`, added `closes / ends / expires` deadline detection so closing times become `(due HH:MM)` instead of start reminders, and added US/UK street address fallback extraction (e.g. `450 Sutter St Suite 1200`)
+- Expanded North American phone detection to recognize `1-800-829-1040` toll-free numbers (without `+`) and dot-separated `415.555.0192` numbers as clean one-click phone pills
+- Added direct **Already paid? Claim key →** self-service Creem order claim link (`claim.html?lang=en`) inside English Settings, ensured English claim page errors never leak Chinese text, and updated local encrypted API key storage copy
 
 ### `v1.20.8` (2026-12-23)
 - Fixed older instances lingering after in-app auto-updates when the Settings modal sheet blocked `NSApp.terminate`: now dismisses modal sheets cleanly with an exit fallback, hardens installer process cleanup, and enforces a single-instance menu bar guard

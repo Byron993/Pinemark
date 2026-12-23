@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.8-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.9-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.8-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.8-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.9-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.9-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -32,7 +32,7 @@
 **Pinemark** 是一款采用纯原生架构打磨的 **macOS 菜单栏宣纸待办助手**（通用二进制，同时支持 Apple Silicon `M1–M6` 与 `Intel` 全系 Mac）：
 
 - 🎨 **6 款纯净单色宣纸主题 + 跟随系统 / 浅色 / 深色外观**：内置 **松叶青、樱花粉、燕麦拿铁、海盐蓝、薰衣草、蜜桃橘**，全界面采用 macOS 原生 `SF Pro` + 苹方 + `SF Pro Rounded` 等宽数字字体与独立圆角分卡排版。
-- ⚡ **工作群长通知 → 1 秒浓缩成待办胶囊**：将几百字群通知直接粘贴进「智能摘要」，自动精准提炼**时间、实体地点与待办事项**，长网址与联系电话自动折叠为可一键点击/复制的胶囊。内置 `DeepSeek`、`通义千问 (Qwen)`、`豆包 (Doubao)`、`智谱 GLM`、`Kimi`、`腾讯混元`、`OpenAI`、`Claude`、`自定义 (OpenAI 兼容)`（密钥安全存于本机 macOS 钥匙串），亦支持免密钥直连 **`Ollama`**。
+- ⚡ **工作群长通知 → 1 秒浓缩成待办胶囊**：将几百字群通知直接粘贴进「智能摘要」，自动精准提炼**时间、实体地点与待办事项**，长网址与联系电话自动折叠为可一键点击/复制的胶囊。内置 `DeepSeek`、`通义千问 (Qwen)`、`豆包 (Doubao)`、`智谱 GLM`、`Kimi`、`腾讯混元`、`OpenAI`、`Claude`、`自定义 (OpenAI 兼容)`（密钥绑定本机硬件加密存于本地保险库），亦支持免密钥直连 **`Ollama`**。
 - ⌨️ **平时隐身菜单栏，`⌥ + Q` 呼之即来**：无 Dock 图标打扰；全屏办公时原位秒开秒收，收起后自动将键盘焦点归还给上一个窗口，完全不断思路。
 - 🍃 **反焦虑「左轨手账」与习惯不标红**：多线程大项目首页只保留当前 1 个「下一步」，远期安排自动收起不刷屏；每周运动、阅读等日常习惯即使漏打卡也始终保持平静灰字，绝不标红制造焦虑。
 - 💳 **每月例行 & 账单分期自动倒数**：勾选完成一次自动扣减剩余期数与待还金额（如 `本期 ¥800 · 剩 3 期 / 待还 ¥2,400`），尾期结清后**自动停止循环**。
@@ -76,15 +76,20 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.20.8`)
-- **通用版安装包**：`Pinemark-1.20.8-Universal.dmg`
-  - **SHA-256**：`a8cfe9f3c9fa8392588697fb8633bbd9bf9bd37c2a3ec61b46f5c37aad4eda06`
-- **应用内更新包**：`Pinemark-1.20.8-Universal.zip`
-  - **SHA-256**：`3b2b45dd0dc8595c59bf9128cc709f0af49de6a80035bb7cd3d395350a9e31d2`
+### 最新版本校验 (`v1.20.9`)
+- **通用版安装包**：`Pinemark-1.20.9-Universal.dmg`
+  - **SHA-256**：`6b3222df0c0cc1d95ad48ef9dfe8701943064d6c221be01b9ead42cb16a208c9`
+- **应用内更新包**：`Pinemark-1.20.9-Universal.zip`
+  - **SHA-256**：`3ad4a303f3189921e31ebe1a65f03f9e0c5327cb714a819dcf30dadd5864359e`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.9` (2026-12-23)
+- 全面打磨海外与英文场景下的**智能摘要**精度：地点查重忽略标点差异（消除诸如 `(Building 4, Room 302) (Location: Building 4 Room 302)` 重复拼接），新增 `closes / ends / expires` 英文截止动词识别（准确转为截止时刻而非提前 20 分钟开始提醒），并补齐欧美街道门牌地址兜底提取（如 `450 Sutter St Suite 1200`）
+- 扩展北美与国际电话识别：原生支持无加号 `1-800-829-1040` 免费热线与点分 `415.555.0192` 格式，一键生成电话胶囊且绝不误判为其他地区号码
+- 完善英文海外自助领码闭环：英文版设置页直连 `claim.html?lang=en` 凭 Creem 订单号自助领码，领码页屏蔽未映射中文错误提示；同步更新设置页 AI 密钥本机加密保存说明文案
 
 ### `v1.20.8` (2026-12-23)
 - 彻底修复自动更新时因「设置」模态弹窗阻挡退出导致旧进程滞留出现双菜单栏图标的问题：更新前主动关闭模态弹窗并兜底退出，同时加入单实例守卫与按内核安装时间自动清理旧进程机制
