@@ -7,18 +7,18 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.3-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
-  [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemark-51o.pages.dev)
-  [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemark-51o.pages.dev)
+  [![Version](https://img.shields.io/badge/version-v1.20.4-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
+  [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
   <p>
     <a href="./README.md">English</a> · <strong>简体中文</strong>
   </p>
 
   <p>
-    <a href="https://pinemark-51o.pages.dev"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemark-51o.pages.dev/releases/Pinemark-1.20.3-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.3-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.4-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.4-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -72,19 +72,24 @@
 - **首次安装说明**：打开 `.dmg` 后将 **Pinemark** 拖入「应用程序」文件夹。由于独立开发软件暂未经过 Apple 公证，首次打开若弹出安全提示，请先点击「完成 / 取消」，随后前往「**系统设置 → 隐私与安全性**」拉到底部点击「**仍要打开**」并验证即可（仅需同意一次）。
 - **免费完整试用**：下载即享 **7 天全功能无限制免费体验**（无需注册、无需绑卡；试用到期后仍始终开放一键导出 `JSON` / `Markdown` 与访达定位，绝不锁死用户数据）。
 - **永久买断**：一次买断，无任何月租订阅；**1 枚激活码可同时激活 2 台 Mac**，支持在旧电脑设置内一键自助解绑换机，日常断网 100% 离线可用。
-  - 🌐 **官方网站与主题交互预览**：[https://pinemark-51o.pages.dev](https://pinemark-51o.pages.dev)
+  - 🌐 **官方网站与主题交互预览**：[https://pinemarkapp.com](https://pinemarkapp.com)
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
-  - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemark-51o.pages.dev/claim.html](https://pinemark-51o.pages.dev/claim.html)
+  - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.20.3`)
-- **通用版安装包**：`Pinemark-1.20.3-Universal.dmg`
-  - **SHA-256**：`17e717bf78fe4e72adac778dc9580380e329b7fb61abae7b85d38e407aed4b53`
-- **应用内更新包**：`Pinemark-1.20.3-Universal.zip`
-  - **SHA-256**：`79ed6617ea490571ecc69a7652a9139cc222452a10ade1756180568bbbff57fd`
+### 最新版本校验 (`v1.20.4`)
+- **通用版安装包**：`Pinemark-1.20.4-Universal.dmg`
+  - **SHA-256**：`a73a90f4a850c96bd118834d7e13bd047ac24ef0303d2285197637c3d9810b4b`
+- **应用内更新包**：`Pinemark-1.20.4-Universal.zip`
+  - **SHA-256**：`ef1b8357547856d12d9f45a9a002c30da6c0129d9b60347f097c9b12c1ed8ca0`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.4` (2026-12-23)
+- 全面切换至自有直连域名（`https://api.pinemarkapp.com` 激活接口与 `https://pinemarkapp.com/release.json` 更新源），国内无需梯子即可 100% 直连完成激活与软件更新
+- 补齐 App 内购买与自助领码入口：设置页「授权与激活」与试用到期锁定页均提供「购买永久激活码」与「凭订单号自助领码」快捷入口
+- 智能摘要 **Ollama** 新增 `/api/tags` 毫秒级连通性与模型校验，自动列出本机已安装模型供一键点选（兼容 `:latest` 标签）
 
 ### `v1.20.3` (2026-12-22)
 - 智能摘要服务商精简更名并全面扩容：将「本地 Ollama」更名为 **`Ollama`**，新增 **通义千问 (Qwen)**、**豆包 (Doubao / 火山方舟)**、**智谱 GLM**、**Kimi**、**腾讯混元** 一键预设
