@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.5-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.6-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.5-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.5-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.6-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.6-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -76,15 +76,20 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.20.5`)
-- **通用版安装包**：`Pinemark-1.20.5-Universal.dmg`
-  - **SHA-256**：`d3210dd4f3629a9c2a62b9fd238eca9a5df004fa97e8a6d8506f4d966c055f41`
-- **应用内更新包**：`Pinemark-1.20.5-Universal.zip`
-  - **SHA-256**：`e0fa8e2208e911d9ac7a49f087ab0453045c633d2422ca3553aeae2b3206adb1`
+### 最新版本校验 (`v1.20.6`)
+- **通用版安装包**：`Pinemark-1.20.6-Universal.dmg`
+  - **SHA-256**：`841a66978a87e1efb0dd711cf59e38ff58e1c17e0bd1629960ad438e1d57b5c7`
+- **应用内更新包**：`Pinemark-1.20.6-Universal.zip`
+  - **SHA-256**：`8eb872d39d6bfef9e8f0fae34bb7996a284cd63ddc15d282626b14d4c0586459`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.6` (2026-12-23)
+- 移除非上架直装包多余的 App Sandbox 限制，彻底修复旧沙盒版自动更新后触发 macOS 沙盒隔离（`QTN_FLAG_SANDBOX`）导致应用无法打开的问题，现已实现真正的**「一键下载 → 校验 → 自动替换并重启」**（标准用户自动弹系统授权提权）
+- 内置首次启动无感容器迁移与目录书签兼容：自动将旧版沙盒容器内的偏好设置、本地数据目录、主题配色与快捷键平滑迁移，数据与激活状态零丢失
+- **一次性升级提示**：由 `v1.20.5` 及更早版本升级至 `v1.20.6` 需通过官网 `.dmg` 手动覆盖安装最后一次；自 `v1.20.6` 起后续每次更新均可 100% 一键自动替换并重启
 
 ### `v1.20.5` (2026-12-23)
 - 修复激活码输入框粘贴多行文本或整段购买通知时因隐藏换行拼接导致的 400 激活失败，现可自动精准提取首枚 `PMK-XXXX-XXXX-XXXX` 激活码
