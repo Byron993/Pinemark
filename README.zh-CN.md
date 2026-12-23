@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 6 款纯色宣纸主题 · 深浅外观 · 内置自动更新 · AI 群通知摘要 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.20.6-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.20.7-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.6-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.6-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.20.7-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.20.7-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -76,15 +76,19 @@
   - 🔑 **永久买断通道（爱发电早鸟价）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.20.6`)
-- **通用版安装包**：`Pinemark-1.20.6-Universal.dmg`
-  - **SHA-256**：`841a66978a87e1efb0dd711cf59e38ff58e1c17e0bd1629960ad438e1d57b5c7`
-- **应用内更新包**：`Pinemark-1.20.6-Universal.zip`
-  - **SHA-256**：`8eb872d39d6bfef9e8f0fae34bb7996a284cd63ddc15d282626b14d4c0586459`
+### 最新版本校验 (`v1.20.7`)
+- **通用版安装包**：`Pinemark-1.20.7-Universal.dmg`
+  - **SHA-256**：`5c37e717a4562698743e2043214fd401c69a0942f25c747d4c16561ad52b75b8`
+- **应用内更新包**：`Pinemark-1.20.7-Universal.zip`
+  - **SHA-256**：`894e4f43976dd0253c07112b38df093dfd3e91553166b39044f078202f8a6da6`
 
 ---
 
 ## 📝 最近更新日志
+
+### `v1.20.7` (2026-12-23)
+- 全面增强**智能摘要**对本地小模型（如 Ollama `qwen2.5:3b` / `llama3.2`）与全系云端模型的日期与时刻解析稳定性：系统提示词自动注入当天星期（如 `2026-12-23（周三）`），Ollama 请求锁定 `temperature=0` 消除随机漏填与算错星期
+- 新增**唯一无歧义日期**与**唯一活动开始时刻**确定性本地兜底：即使轻量模型漏填 `dueDate` / `eventTime` 或算错「下周X」，也能稳定补齐截止日期与提前 20 分钟系统提醒（多日期歧义与待定事项仍保持留空不乱猜）
 
 ### `v1.20.6` (2026-12-23)
 - 移除非上架直装包多余的 App Sandbox 限制，彻底修复旧沙盒版自动更新后触发 macOS 沙盒隔离（`QTN_FLAG_SANDBOX`）导致应用无法打开的问题，现已实现真正的**「一键下载 → 校验 → 自动替换并重启」**（标准用户自动弹系统授权提权）
