@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 苹果日历原生联动 · AI 群通知摘要 · 6 款纯色主题与深浅外观 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.2-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.3-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.2-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.2-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.3-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.3-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -32,7 +32,7 @@
 **Pinemark** 是一款采用纯原生 SwiftUI 架构打磨的 **macOS 菜单栏宣纸待办助手**（通用二进制，同时支持 Apple Silicon `M1–M6` 与 `Intel` 全系 Mac）：
 
 - 📅 **苹果日历原生联动（自动同步 iPhone / iPad / Apple Watch）**：按需开启后在苹果日历中维护独立的「Pinemark」专属日历（绝不改动你的其他日历），经由 iCloud 自动同步至手机与手表；带时刻待办生成时间块、分期例行按剩余期数自动封顶、已完成事项默认标 `✓` 保留 90 天复盘，新建任务时还会实时预警时间冲突。
-- ⚡ **工作群长通知 → 1 秒浓缩成待办胶囊**：将几百字群通知直接粘贴进「智能摘要」，自动精准提炼**时间、实体地点与待办事项**，长网址与联系电话自动折叠为可一键点击/复制的胶囊。内置 **DeepSeek、通义千问、豆包、智谱 GLM、Kimi、腾讯混元、OpenAI、Claude**（密钥仅在本机加密保存），亦支持直连本机免费 **`Ollama`** 100% 离线摘要。
+- ⚡ **工作群文字 / 截图 → 1 秒浓缩成待办胶囊**：将群通知文字或截图直接粘贴（`⌘V` / 选取图片，内置 **Apple Vision 本地离线识字**，0 识字费用、原图不上传云端）进「智能摘要」，自动精准提炼**时间、实体地点与待办事项**，长网址与联系电话自动折叠为可一键点击/复制的胶囊。内置 **DeepSeek、通义千问、豆包、智谱 GLM、Kimi、腾讯混元、OpenAI、Claude**（密钥仅在本机加密保存），亦支持直连本机免费 **`Ollama`** 100% 离线摘要。
 - 🎨 **6 款纯净单色宣纸主题 + 跟随系统 / 浅色 / 深色外观**：内置 **松叶青、樱花粉、燕麦拿铁、海盐蓝、薰衣草、蜜桃橘**，全界面采用 macOS 原生 `SF Pro` + 苹方 + `SF Pro Rounded` 等宽数字字体与独立圆角分卡排版。
 - ⌨️ **平时隐身菜单栏，`⌥ + Q` 呼之即来**：默认靠右停靠在第三方菜单栏最外侧，刘海屏 MacBook 也不怕被挤隐藏（并可选在程序坞显示图标）；全屏办公时原位秒开秒收，收起自动将键盘焦点归还给上一个窗口。
 - 🍃 **反焦虑「左轨手账」与账单分期倒数**：多线程大项目首页只保留当前 1 个「下一步」，远期安排自动折叠；每月分期勾选一次自动扣减剩余期数与待还金额，尾期结清后**自动停止循环**。
@@ -76,17 +76,21 @@
   - 🔑 **永久买断通道（爱发电早鸟价 ¥29.9）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.21.2`)
-- **通用版安装包**：`Pinemark-1.21.2-Universal.dmg`
-  - **SHA-256**：`948d02d0fecf15575ee5480faaaba7ab7388f8522a4959fbd7fd122b076c4c8c`
-- **应用内更新包**：`Pinemark-1.21.2-Universal.zip`
-  - **SHA-256**：`05e040c47dc6c2ddb815e6121f3c574006471864e376790be095ff8d18185f81`
+### 最新版本校验 (`v1.21.3`)
+- **通用版安装包**：`Pinemark-1.21.3-Universal.dmg`
+  - **SHA-256**：`c55ff950c4e6ed76fd0eca01b9939311e995e23460f03dfe33ddec73c568a0a5`
+- **应用内更新包**：`Pinemark-1.21.3-Universal.zip`
+  - **SHA-256**：`812bdfeeb1fbf6140d81ba71ddfd22287c30d13a8cbb386c37b12c1c6fb23120`
 
 ---
 
 ## 📝 最近更新日志
 
 > 查看完整历史版本请访问 [pinemarkapp.com/changelog.html](https://pinemarkapp.com/changelog.html)。
+
+### `v1.21.3` (2026-12-24)
+- **Apple Vision 本地截图识字（智能摘要）**：在首页「新建待办 → 智能摘要」与主题「添加子任务 → 智能摘要」中，支持点击「选取图片 / 换图」或直接 `⌘V` 粘贴微信/邮件截图与访达图片文件，全程通过 macOS 内置 Apple Vision 在本机离线识字（0 识字费用、不上传原图、全系 macOS 14+ 可用）
+- **沉浸式图片附件卡片**：识字后默认折叠原文不刷屏，点击缩略图可预览原图，展开「查看原文」修改后可重新生成；自动衔接已配置 AI 生成待办草稿，并内置两段式进度提示、无字图零 Token 拦截与模糊图预警
 
 ### `v1.21.2` (2026-12-24)
 - 菜单栏图标默认站位在第三方区域最右侧（紧挨控制中心），防止 MacBook 刘海屏或多图标环境下被挤掉隐藏（保留用户手动 `⌘` 拖动过的位置）

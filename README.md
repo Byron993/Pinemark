@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · Apple Calendar Sync · AI Smart Summary · 6 Pure Themes in Light & Dark · 100% Local**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.2-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.3-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.2-Universal.dmg"><strong>📥 Download Universal DMG</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.2-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.3-Universal.dmg"><strong>📥 Download Universal DMG</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.3-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -32,7 +32,7 @@ Most to-do apps today feel like a second job—bloated Electron windows, aggress
 **Pinemark** is a featherweight native SwiftUI macOS menu bar taskbook crafted for calm, focused daily work and life across Apple Silicon (`M1–M6`) and Intel Macs:
 
 - 📅 **Native Apple Calendar Sync (iPhone, iPad & Apple Watch)**: Opt in to sync timed tasks, weekly/monthly routines, and installment reminders into a dedicated `Pinemark` calendar via EventKit—never touching your existing calendars. Automatically reaches your iPhone, iPad, and Apple Watch over iCloud with live same-day workload and time-conflict warnings when scheduling.
-- ⚡ **Paste a Message → Get a Clean Task in 1 Second**: Drop long group messages or emails into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with your own `OpenAI`, `Claude`, `DeepSeek`, `OpenRouter`, or custom OpenAI-compatible API key (encrypted locally on your Mac) or **100% free & offline via local `Ollama`**.
+- ⚡ **Paste a Message or Screenshot → Get a Clean Task in 1 Second**: Paste long group messages, emails, or screenshots (`⌘V` / Image picker, read 100% locally via on-device **Apple Vision OCR** at zero OCR cost without uploading images) into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with your own `OpenAI`, `Claude`, `DeepSeek`, `OpenRouter`, or custom OpenAI-compatible API key (encrypted locally on your Mac) or **100% free & offline via local `Ollama`**.
 - 🎨 **6 Pure Paper Palettes + System / Light / Dark Mode**: Switch effortlessly among **Pine, Sakura, Oat Latte, Sea Salt, Lavender, and Peach** in both Light and Dark appearances—rendered with macOS built-in `SF Pro` and tabular `SF Pro Rounded` typography in crisp independent rounded cards.
 - ⌨️ **Quietly Lives in Your Menu Bar (`⌥ + Q`)**: Defaults to the rightmost third-party menu bar slot so it stays visible even on notched MacBooks (with an optional **Show Icon in Dock** toggle). Summon or dismiss right over full-screen apps with `⌥ + Q` and return keyboard focus automatically.
 - 🍃 **Calm Left-Rail Projects & Anxiety-Free Routines**: Surface only **one Next Step** per project on your home sheet while folding distant tasks out of sight. Monthly installment routines automatically count down remaining periods and stop on payoff.
@@ -76,17 +76,21 @@ Most to-do apps today feel like a second job—bloated Electron windows, aggress
   - 🔑 **Buy Lifetime License ($4.99 Early-Bird)**: [Purchase Lifetime License](https://www.creem.io/product/prod_3JwQP2GcZWUOdND05rBQE6)
   - 🧾 **Instant License Key Claim**: [https://pinemarkapp.com/claim.html?lang=en](https://pinemarkapp.com/claim.html?lang=en)
 
-### Latest Release Verification (`v1.21.2`)
-- **Universal DMG**: `Pinemark-1.21.2-Universal.dmg`
-  - **SHA-256**: `948d02d0fecf15575ee5480faaaba7ab7388f8522a4959fbd7fd122b076c4c8c`
-- **In-App Update ZIP**: `Pinemark-1.21.2-Universal.zip`
-  - **SHA-256**: `05e040c47dc6c2ddb815e6121f3c574006471864e376790be095ff8d18185f81`
+### Latest Release Verification (`v1.21.3`)
+- **Universal DMG**: `Pinemark-1.21.3-Universal.dmg`
+  - **SHA-256**: `c55ff950c4e6ed76fd0eca01b9939311e995e23460f03dfe33ddec73c568a0a5`
+- **In-App Update ZIP**: `Pinemark-1.21.3-Universal.zip`
+  - **SHA-256**: `812bdfeeb1fbf6140d81ba71ddfd22287c30d13a8cbb386c37b12c1c6fb23120`
 
 ---
 
 ## 📝 Recent Changelog
 
 > View the complete version history at [pinemarkapp.com/changelog.html](https://pinemarkapp.com/changelog.html?lang=en).
+
+### `v1.21.3` (2026-12-24)
+- **On-Device Apple Vision Screenshot OCR**: Paste screenshots (`⌘V`) or click **Image / Replace** inside **AI Smart Summary** (both **New Task** and **Add Subtask**) to read text 100% locally on your Mac at zero OCR cost without uploading original images (works on every macOS 14+ Apple Silicon & Intel Mac)
+- **Collapsible Image Attachment Card**: Keeps the popover tidy by folding raw OCR text behind a compact card (click the thumbnail to preview the screenshot, expand **Show text** to edit and re-extract), automatically chaining into your AI provider with clear two-step progress, empty-image zero-token protection, and blurry-image warnings
 
 ### `v1.21.2` (2026-12-24)
 - Menu bar icon now defaults to the rightmost third-party slot right beside Control Center so it stays visible on crowded or notched MacBook menu bars (preserving any manually `⌘`-dragged position)
