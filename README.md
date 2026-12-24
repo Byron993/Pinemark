@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · Apple Calendar Sync · AI Smart Summary · 6 Pure Themes in Light & Dark · 100% Local**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.3-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.4-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.3-Universal.dmg"><strong>📥 Download Universal DMG</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.3-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.4-Universal.dmg"><strong>📥 Download Universal DMG</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.4-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -33,7 +33,7 @@ Most to-do apps today feel like a second job—bloated Electron windows, aggress
 
 - 📅 **Native Apple Calendar Sync (iPhone, iPad & Apple Watch)**: Opt in to sync timed tasks, weekly/monthly routines, and installment reminders into a dedicated `Pinemark` calendar via EventKit—never touching your existing calendars. Automatically reaches your iPhone, iPad, and Apple Watch over iCloud with live same-day workload and time-conflict warnings when scheduling.
 - ⚡ **Paste a Message or Screenshot → Get a Clean Task in 1 Second**: Paste long group messages, emails, or screenshots (`⌘V` / Image picker, read 100% locally via on-device **Apple Vision OCR** at zero OCR cost without uploading images) into **AI Smart Summary** to deterministically extract **what, where, and when**, while folding long URLs and phone numbers into one-click action pills. Works with your own `OpenAI`, `Claude`, `DeepSeek`, `OpenRouter`, or custom OpenAI-compatible API key (encrypted locally on your Mac) or **100% free & offline via local `Ollama`**.
-- 🎨 **6 Pure Paper Palettes + System / Light / Dark Mode**: Switch effortlessly among **Pine, Sakura, Oat Latte, Sea Salt, Lavender, and Peach** in both Light and Dark appearances—rendered with macOS built-in `SF Pro` and tabular `SF Pro Rounded` typography in crisp independent rounded cards.
+- 🎨 **6 Pure Paper Palettes + Featured Artwork Themes (Light & Dark)**: Switch effortlessly among **Pine, Sakura, Oat Latte, Sea Salt, Lavender, and Peach**, or step into **Featured → Starry Christmas**—a full-panel Van Gogh impasto *Starry Night* painting with gentle 24fps snowfall and true in-window frosted satin glass cards.
 - ⌨️ **Quietly Lives in Your Menu Bar (`⌥ + Q`)**: Defaults to the rightmost third-party menu bar slot so it stays visible even on notched MacBooks (with an optional **Show Icon in Dock** toggle). Summon or dismiss right over full-screen apps with `⌥ + Q` and return keyboard focus automatically.
 - 🍃 **Calm Left-Rail Projects & Anxiety-Free Routines**: Surface only **one Next Step** per project on your home sheet while folding distant tasks out of sight. Monthly installment routines automatically count down remaining periods and stop on payoff.
 - 🛡️ **100% Local Plain-Text JSON & Free iCloud Sync**: No sign-up, no telemetry, no cloud lock-in. Tasks live as plain `JSON` on your Mac with one-click `JSON` / `Markdown` export and backup import/export. Point the data folder to `iCloud Drive` to sync seamlessly across two Macs.
@@ -76,17 +76,21 @@ Most to-do apps today feel like a second job—bloated Electron windows, aggress
   - 🔑 **Buy Lifetime License ($4.99 Early-Bird)**: [Purchase Lifetime License](https://www.creem.io/product/prod_3JwQP2GcZWUOdND05rBQE6)
   - 🧾 **Instant License Key Claim**: [https://pinemarkapp.com/claim.html?lang=en](https://pinemarkapp.com/claim.html?lang=en)
 
-### Latest Release Verification (`v1.21.3`)
-- **Universal DMG**: `Pinemark-1.21.3-Universal.dmg`
-  - **SHA-256**: `c55ff950c4e6ed76fd0eca01b9939311e995e23460f03dfe33ddec73c568a0a5`
-- **In-App Update ZIP**: `Pinemark-1.21.3-Universal.zip`
-  - **SHA-256**: `812bdfeeb1fbf6140d81ba71ddfd22287c30d13a8cbb386c37b12c1c6fb23120`
+### Latest Release Verification (`v1.21.4`)
+- **Universal DMG**: `Pinemark-1.21.4-Universal.dmg`
+  - **SHA-256**: `6a44e3dc5a441bad02038ee6b9e125aee175b1e69fad029418e2574f7757ce9f`
+- **In-App Update ZIP**: `Pinemark-1.21.4-Universal.zip`
+  - **SHA-256**: `bdfdf8a843383e5e288993e786ea05b048115dd7c740dec86a82ba1dc33271ee`
 
 ---
 
 ## 📝 Recent Changelog
 
 > View the complete version history at [pinemarkapp.com/changelog.html](https://pinemarkapp.com/changelog.html?lang=en).
+
+### `v1.21.4` (2026-12-24)
+- **Featured Themes (`Classic | Featured` in Settings)**: Upgraded Theme Color with a native Apple-style segmented switcher and horizontal wallpaper-style artwork cards so future seasonal & artistic themes scale effortlessly without adding extra rows
+- **Debut Featured Theme — Starry Christmas**: A serene Van Gogh impasto oil painting spanning the full popover with gentle 24fps snowfall (0% CPU when closed, respects Reduce Motion) and true in-window coordinate-locked frosted satin glass cards that keep tasks sharp while letting the golden crescent moon and candlelit tree softly glow through; defaults to Dark mode when selected while leaving Light mode freely selectable (and automatically restores your prior appearance when returning to Classic)
 
 ### `v1.21.3` (2026-12-24)
 - **On-Device Apple Vision Screenshot OCR**: Paste screenshots (`⌘V`) or click **Image / Replace** inside **AI Smart Summary** (both **New Task** and **Add Subtask**) to read text 100% locally on your Mac at zero OCR cost without uploading original images (works on every macOS 14+ Apple Silicon & Intel Mac)
