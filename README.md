@@ -7,7 +7,7 @@
 
   **Native macOS Menu Bar Taskbook · Apple Calendar Sync · AI Smart Summary · 6 Pure Themes in Light & Dark · 100% Local**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.5-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.6-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com/?lang=en)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com/?lang=en)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com/?lang=en"><strong>🌐 Official Website</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.5-Universal.dmg"><strong>📥 Download Universal DMG</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.5-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.6-Universal.dmg"><strong>📥 Download Universal DMG</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.6-Universal.dmg"><strong>💿 GitHub Releases Mirror (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 Feedback &amp; Issues</strong></a>
   </p>
 </div>
@@ -76,17 +76,21 @@ Most to-do apps today feel like a second job—bloated Electron windows, aggress
   - 🔑 **Buy Lifetime License ($4.99 Early-Bird)**: [Purchase Lifetime License](https://www.creem.io/product/prod_3JwQP2GcZWUOdND05rBQE6)
   - 🧾 **Instant License Key Claim**: [https://pinemarkapp.com/claim.html?lang=en](https://pinemarkapp.com/claim.html?lang=en)
 
-### Latest Release Verification (`v1.21.5`)
-- **Universal DMG**: `Pinemark-1.21.5-Universal.dmg`
-  - **SHA-256**: `5631bcd86e7d6f19deee2cc2493d86c0f9ea8ad56c0b947071b2c266c64fa51e`
-- **In-App Update ZIP**: `Pinemark-1.21.5-Universal.zip`
-  - **SHA-256**: `861fd3e79077958b7de337f0836b1d6f232aa69f9ea4a3f110fa5cad7caef6cf`
+### Latest Release Verification (`v1.21.6`)
+- **Universal DMG**: `Pinemark-1.21.6-Universal.dmg`
+  - **SHA-256**: `301a238f7c21cf46c86e3ea4c7dced958470dafa1d01abb445486dbed562d9e8`
+- **In-App Update ZIP**: `Pinemark-1.21.6-Universal.zip`
+  - **SHA-256**: `d28d7fc1a5d429d74caacba220e30710b38b93752d6f1b7eb89bd252fbb4e485`
 
 ---
 
 ## 📝 Recent Changelog
 
 > View the complete version history at [pinemarkapp.com/changelog.html](https://pinemarkapp.com/changelog.html?lang=en).
+
+### `v1.21.6` (2026-12-25)
+- **Configurable AI Smart Summary Reminder Lead Time (30m Default)**: Added a native segmented bar (`10m / 20m / 30m / Custom`) under **Settings → More Settings → AI Smart Summary** for all providers (including Ollama), with an expandable inline custom input (`0–180 min`, `0 = at start`)
+- **Calendar Sync Lead-Time Alignment**: Apple Calendar Sync and scheduling conflict checks automatically honor your configured lead time (while staying backward-compatible with legacy 20-minute reminders)
 
 ### `v1.21.5` (2026-12-25)
 - **Distraction-Free Main Header**: Removed persistent notification-disabled banners from the main popover header, fully respecting users who prefer to keep macOS notifications off
