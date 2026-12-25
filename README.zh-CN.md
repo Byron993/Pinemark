@@ -7,7 +7,7 @@
 
   **Mac 原生菜单栏待办助手 · 苹果日历原生联动 · AI 群通知摘要 · 6 款纯色主题与深浅外观 · 100% 本地存储**
 
-  [![Version](https://img.shields.io/badge/version-v1.21.4-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
+  [![Version](https://img.shields.io/badge/version-v1.21.5-2D5542?style=flat-square)](https://github.com/Byron993/Pinemark/releases/latest)
   [![Platform](https://img.shields.io/badge/macOS-14.0%2B-1D1D1F?style=flat-square)](https://pinemarkapp.com)
   [![Arch](https://img.shields.io/badge/arch-Apple%20Silicon%20(M1--M6)%20%26%20Intel-33658A?style=flat-square)](https://pinemarkapp.com)
 
@@ -17,8 +17,8 @@
 
   <p>
     <a href="https://pinemarkapp.com"><strong>🌐 访问官方网站</strong></a> ·
-    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.4-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
-    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.4-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
+    <a href="https://pinemarkapp.com/releases/Pinemark-1.21.5-Universal.dmg"><strong>📥 官网高速下载 (.dmg)</strong></a> ·
+    <a href="https://github.com/Byron993/Pinemark/releases/latest/download/Pinemark-1.21.5-Universal.dmg"><strong>💿 GitHub 备用直链 (.dmg)</strong></a> ·
     <a href="https://github.com/Byron993/Pinemark/issues"><strong>💬 问题反馈 (Issues)</strong></a>
   </p>
 </div>
@@ -76,17 +76,21 @@
   - 🔑 **永久买断通道（爱发电早鸟价 ¥29.9）**：[前往购买激活码](https://afdian.com/item/56a2256efc7e11f1a7ee52540083324c)
   - 🧾 **24h 凭订单号自助秒领激活码**：[https://pinemarkapp.com/claim.html](https://pinemarkapp.com/claim.html)
 
-### 最新版本校验 (`v1.21.4`)
-- **通用版安装包**：`Pinemark-1.21.4-Universal.dmg`
-  - **SHA-256**：`6a44e3dc5a441bad02038ee6b9e125aee175b1e69fad029418e2574f7757ce9f`
-- **应用内更新包**：`Pinemark-1.21.4-Universal.zip`
-  - **SHA-256**：`bdfdf8a843383e5e288993e786ea05b048115dd7c740dec86a82ba1dc33271ee`
+### 最新版本校验 (`v1.21.5`)
+- **通用版安装包**：`Pinemark-1.21.5-Universal.dmg`
+  - **SHA-256**：`5631bcd86e7d6f19deee2cc2493d86c0f9ea8ad56c0b947071b2c266c64fa51e`
+- **应用内更新包**：`Pinemark-1.21.5-Universal.zip`
+  - **SHA-256**：`861fd3e79077958b7de337f0836b1d6f232aa69f9ea4a3f110fa5cad7caef6cf`
 
 ---
 
 ## 📝 最近更新日志
 
 > 查看完整历史版本请访问 [pinemarkapp.com/changelog.html](https://pinemarkapp.com/changelog.html)。
+
+### `v1.21.5` (2026-12-25)
+- **主面板顶部极简免打扰**：尊重用户自行关闭系统通知的选择，彻底移除主面板顶部常驻的「Mac 通知已关闭…」及授权催促提示行，保持顶部清爽美观
+- **设置页权限状态静默化**：未开启通知或未启用「苹果日历联动」时统一以平静中性灰呈现，不再标红显示警示字样或「无权限」催促
 
 ### `v1.21.4` (2026-12-24)
 - **设置页「日常宣纸｜主题限定」苹果化收纳**：右上角升级为与外观对齐的分段切换，切到「主题限定」后以横向滑选的 Apple 壁纸风油画小卡展示，后续新增任意艺术或季节主题绝不加行
